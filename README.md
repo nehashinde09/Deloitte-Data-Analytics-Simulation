@@ -21,16 +21,14 @@ This repository showcases my work and key findings from the Deloitte Australia D
 • Identified specific devices and locations with the highest unplanned downtime to help optimize maintenance schedules.
 
 Dashboard Preview
-
-
-
+Daikibo_Downtime_Dashborad.png
 
 📈 Task 2: Workplace Equality Classification (Excel)
 
 • Analyzed 37 rows of factory equality scores and classified pay/equality gaps into clear categories (Fair, Unfair, Highly Discriminative) using nested IF and ABS formulas.
 
 Excel Formula & Output Preview
-
+Equality_Table_Completed.xlsx
 
 🎓 Certification
 

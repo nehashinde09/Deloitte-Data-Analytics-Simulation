@@ -21,7 +21,7 @@ This repository showcases my work and key findings from the Deloitte Australia D
 • Identified specific devices and locations with the highest unplanned downtime to help optimize maintenance schedules.
 
 Dashboard Preview
-![Deloitte Telemetry Dashboard](Daikibo_Downtime_Dashborad.png)
+![Deloitte Telemetry Dashboard](Daikibo_Downtime_Dashboard.png)
 
 📈 Task 2: Workplace Equality Classification (Excel)
 
